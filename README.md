@@ -7,6 +7,7 @@ Bisa dipasang ke **Claude Code, Codex CLI, Gemini CLI, Cursor**, atau agent lain
 Bayangkan sebuah tim kecil: ada **mandor** (SPV) yang membagi tugas, **programmer** yang menulis kode, **reviewer** yang memeriksa, **QA** yang menguji, dan **petugas rilis** yang deploy dan membuat PR. Kamu cukup mengetik satu perintah; tim agen bekerja, lalu bertanya kepadamu hanya untuk keputusan penting.
 
 > Status: **v1**, kerangka lengkap dan teruji dengan tes otomatis, **belum dicoba di tiket nyata**.
+> **Sedang dikerjakan (branch `develop`):** runtime agentic mandiri yang tidak bergantung pada Claude Code atau agent lain; model diakses lewat API. Spec di repo ini tetap sumber kebenaran. Status: Phase 0 (audit + rencana) selesai, lihat [rencana migrasi](docs/agentic-migration-plan.md), [glosarium](docs/glossary.md), [context map](docs/context-map.md).
 > Workflow saudara: [mobiledev-agent-workflow](https://github.com/roiskhoiron/mobiledev-agent-workflow) (aplikasi mobile) dan [sdd-agent-workflow](https://github.com/roiskhoiron/sdd-agent-workflow) (pembuat tiket).
 
 ## Daftar isi
